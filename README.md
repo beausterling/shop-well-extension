@@ -56,8 +56,8 @@ Shop Well helps people with chronic conditions and food allergies make safer sho
 ### Method 1: Direct Product Page Analysis
 
 1. **Visit a product page**:
-   - Amazon: https://www.amazon.com/dp/B00I8GQUAC (Gatorade)
-   - Walmart: https://www.walmart.com/ip/142558029 (Organic Whole Milk)
+   - Amazon: any food product page on https://www.amazon.com
+   - Walmart: any food product page on https://www.walmart.com
 
 2. **Open the side panel**:
    - Click the **Shop Well extension icon** in the Chrome toolbar
